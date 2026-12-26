@@ -133,10 +133,10 @@
         </section>
         <section class="links">
           <ul>
-            <a href="./public/MetaDiffuser.pdf" download="MetaDiffuser.pdf">
+            <a href="https://proceedings.mlr.press/v202/ni23a.html" rel="noreferrer" target="_blank">
               <li>
                 <span class="icon"> <img src="./public/paper.svg" /> </span
-                ><span>Paper</span>
+                ><span>Paper (ICML 2023)</span>
               </li>
             </a>
             <a href="https://arxiv.org/abs/2305.19923" rel="noreferrer" target="_blank">
@@ -150,7 +150,7 @@
                 <span class="icon">
                   <img src="./public/github.svg" />
                 </span>
-                <span>Code</span>
+                <span>Code &amp; Logs</span>
               </li>
             </a>
           </ul>
@@ -239,7 +239,7 @@
       <section class="details">
         <h2>Experimental Results</h2>
         <p style="font-family: 'Times New Roman'">
-          Meta-testing learning curves of MetaDiffuser against offline meta-RL baselines (Prompt-DT, CORRO, FOCAL, and CVAE-Planner) across six benchmarks with reward and dynamics shifts, averaged over five random seeds on unseen test tasks (DeepMind <code>mujoco</code> 5-seed reproduction; full code and all 150 raw per-seed logs are available in the Code package above). Dashed lines indicate single-task SAC oracle performance.
+          Meta-testing learning curves of MetaDiffuser against offline meta-RL baselines (Prompt-DT, CORRO, FOCAL, and CVAE-Planner) across six benchmarks with reward and dynamics shifts, averaged over five random seeds on unseen test tasks. Dashed lines indicate single-task SAC oracle performance.
         </p>
         <div style="display: flex; justify-content: center; margin: 16px auto; width: 100%">
           <img
@@ -247,6 +247,12 @@
             src="./public/images/training_curves.png"
             alt="Meta-testing learning curves across six offline meta-RL benchmarks"
           />
+        </div>
+        <a class="anchor" id="reproduction-note"></a>
+        <div style="margin-top: 24px; padding-top: 12px; border-top: 1px solid #e0e0e0; font-family: 'Times New Roman'; font-size: 0.92rem; color: #555;">
+          <p style="margin: 0;">
+            <strong>Code &amp; Reproduction Note:</strong> To support long-term reproducibility following the deprecation of legacy <code>mujoco_py</code>, the curves above and the <a href="./codes/metadiffuser-code.zip" download>Code &amp; Logs</a> package provide an updated PyTorch implementation migrated to DeepMind <code>mujoco</code>, including all 150 raw per-seed evaluation logs (6 environments &times; 5 methods &times; 5 seeds, 50 checkpoints per run, unsmoothed population mean &plusmn; std). Because simulator versions differ, DeepMind <code>mujoco</code> returns are reported separately from the original ICML 2023 <code>mujoco_py</code> paper.
+          </p>
         </div>
       </section>
     </main>
